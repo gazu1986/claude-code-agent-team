@@ -1,0 +1,51 @@
+.claude-plugin/marketplace.json
+  s_352504a7b0942f::t_1c08e2a3cf6b31 1-11
+.claude-plugin/plugin.json
+  s_352504a7b0942f::t_7cfea7c51f2dc1 1-9
+LICENSE
+  s_352504a7b0942f::t_b9c816d44980a9 1-21
+README.md
+  s_352504a7b0942f::t_3f9ec87aa62553 1-73
+agents/check-boundaries.md
+  s_352504a7b0942f::t_42a00589952e8e 1-47
+agents/check-conventions.md
+  s_352504a7b0942f::t_5cab49244bdd27 1-37
+agents/check-correctness.md
+  s_352504a7b0942f::t_6b58e2e5b39ee6 1-38
+agents/check-email.md
+  s_352504a7b0942f::t_b5ec94cab775ba 1-43
+agents/check-regressions.md
+  s_352504a7b0942f::t_a9f5ea77df7e4a 1-41
+agents/check-security.md
+  s_352504a7b0942f::t_6679ce77ac8768 1-48
+agents/check-tests.md
+  s_352504a7b0942f::t_a68b7cf17b128a 1-37
+agents/design-debt-auditor.md
+  s_352504a7b0942f::t_14645325956e69 1-36
+agents/integration-planner.md
+  s_352504a7b0942f::t_b526077043dac0 1-48
+agents/refactor-scripter.md
+  s_352504a7b0942f::t_2eb3b819669ed9 1-32
+agents/schema-planner.md
+  s_352504a7b0942f::t_11aaf9553cdfc1 1-41
+agents/ui-builder.md
+  s_352504a7b0942f::t_0ee5e9fce23d7f 1-37
+skills/crew-review/SKILL.md
+  s_352504a7b0942f::t_91ac0ed32219fc 1-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "57356fb9541b0d6ff63a66e2eb478174f3fde933",
+  "prompts": {},
+  "sessions": {
+    "s_352504a7b0942f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28fd66a8-aaec-47fb-ab61-586d8080c837",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "gazu1986 <vasic.marko.bg@gmail.com>"
+    }
+  }
+}
