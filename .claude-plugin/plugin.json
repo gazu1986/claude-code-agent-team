@@ -1,0 +1,9 @@
+{
+  "name": "agent-team",
+  "version": "1.0.0",
+  "description": "Stack-agnostic Claude Code agents: /crew-review runs parallel reviewers and a skeptic pass that tries to disprove every finding, plus planners for integrations and schemas, a UI builder, a design-debt auditor and a refactor scripter.",
+  "author": { "name": "gazu1986" },
+  "repository": "https://github.com/gazu1986/claude-code-agent-team",
+  "license": "MIT",
+  "keywords": ["code-review", "agents", "subagents", "refactoring", "design-system"]
+}

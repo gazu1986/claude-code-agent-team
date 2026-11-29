@@ -1,0 +1,11 @@
+{
+  "name": "agent-team",
+  "owner": { "name": "gazu1986" },
+  "plugins": [
+    {
+      "name": "agent-team",
+      "source": "./",
+      "description": "Parallel code review with a skeptic pass, plus planning, UI and refactoring agents. Works in any stack."
+    }
+  ]
+}
